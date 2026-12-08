@@ -193,7 +193,7 @@
             this.btnSend.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSend.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.btnSend.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnSend.Location = new System.Drawing.Point(584, 291);
+            this.btnSend.Location = new System.Drawing.Point(580, 293);
             this.btnSend.Name = "btnSend";
             this.btnSend.Size = new System.Drawing.Size(172, 62);
             this.btnSend.TabIndex = 11;

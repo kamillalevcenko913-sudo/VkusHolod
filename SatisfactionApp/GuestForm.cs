@@ -25,7 +25,7 @@ namespace SatisfactionApp
         }
         // КНОПКА ОСТАВИТЬ ОТЗЫВ
         private void btnSend_Click(object sender, EventArgs e)
-        { 
+        {
             if (string.IsNullOrWhiteSpace(txtName.Text) || cmbCategory.SelectedIndex == -1 || string.IsNullOrWhiteSpace(txtText.Text))
             {
                 MessageBox.Show("Пожалуйста, заполните все поля!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -74,7 +74,7 @@ namespace SatisfactionApp
         //КНОПКА ВЫЙТИ НА ГЛАВНУЮ
         private void btnBack_Click(object sender, EventArgs e)
         {
-            
+
             Form1 mainForm = new Form1();
             mainForm.Show();
             this.Close();
@@ -90,5 +90,6 @@ namespace SatisfactionApp
         public int Rating { get; set; }
     }
 }
-    
+
+
 

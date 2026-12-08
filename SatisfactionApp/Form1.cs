@@ -26,7 +26,7 @@ namespace SatisfactionApp
         //ВОЙТИ КАК АДМИНИСТРАТОР
         private void btnAdmin_Click(object sender, EventArgs e)
         {
-            if (txtPassword.Text == "Cream777") //пароль!!!!!!!ю
+            if (txtPassword.Text == "Cream777") //пароль!!!!!!!
             {
                 AdminForm admin = new AdminForm();
                 admin.Show();
