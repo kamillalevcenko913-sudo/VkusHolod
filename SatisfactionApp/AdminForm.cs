@@ -89,6 +89,7 @@ namespace SatisfactionApp
             UpdateGrid();
             CalculateStats();
         }
+
         //выйти 
         private void btnBack_Click(object sender, EventArgs e)
         {
@@ -103,3 +104,4 @@ namespace SatisfactionApp
         }
     }
 }
+
